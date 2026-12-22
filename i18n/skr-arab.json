@@ -1,0 +1,11 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"spellingapi-desc": "ہجے جانچݨ کیتے API ماڈیول فراہم کریندا ہے۔",
+	"apihelp-spellingapi-summary": "متن سٹرنگ دے ہجے چیک کرو۔",
+	"apihelp-spellingapi-param-text": "متن، جیندے ہجے تساں چیک کرݨا چاہندے وے۔",
+	"apihelp-spellingapi-param-langcode": "زبان کوڈ۔ طے تھیا وکی دی مواد زبان دا کوڈ ہے۔"
+}
